@@ -669,6 +669,11 @@ python3 src/download_papers.py --reconcile-only
 
 ## Using the corpus
 
+For visual exploration, open [the corpus browser](viewer/index.html) and choose the
+`data/final` folder. It provides search, filters, paper previews, and figure/table
+galleries without installing dependencies. See [viewer instructions](viewer/README.md)
+for automatic loading through a local static server and the browser checks.
+
 ```python
 import json
 from pathlib import Path
