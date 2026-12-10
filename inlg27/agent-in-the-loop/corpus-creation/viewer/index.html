@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Shared-task corpus</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="corpus.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="identity"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 5h10v22H4zM18 5h10v22H18zM8 10h2m-2 5h2m12-5h2m-2 5h2"/></svg></span><div><h1>Shared-task corpus</h1><p>Browse the evidence behind the tasks.</p></div></div>
+    <div class="source-controls"><span id="source-name">Local corpus browser</span><button class="button primary" id="open-folder" type="button">Choose final folder</button><input id="folder" type="file" webkitdirectory multiple hidden></div>
+  </header>
+  <div id="notice" class="notice" role="status">Open your <strong>final</strong> folder to explore its tasks and papers. Selected files stay on this computer.</div>
+  <main id="main" tabindex="-1">
+    <section id="overview-page" class="overview-page" aria-label="Corpus overview">
+      <div class="overview-intro">
+        <h2>Explore the corpus</h2>
+        <p id="overview-description">A bird’s-eye view of the shared tasks, their papers, and the material collected around them.</p>
+      </div>
+      <form id="filters" role="search">
+        <label class="search-label" for="query">Search the corpus
+          <input id="query" type="search" placeholder="Task, paper, author, or team…" autocomplete="off">
+        </label>
+        <div class="filter-grid">
+          <label>Collection<select id="venue"><option value="">All collections</option></select></label>
+          <label>Research field<select id="field"><option value="">All fields</option></select></label>
+          <label>From year<select id="from"><option value="">Any year</option></select></label>
+          <label>To year<select id="to"><option value="">Any year</option></select></label>
+        </div>
+        <div class="filter-bottom">
+          <label class="checkbox"><input id="code" type="checkbox"> Has participant code links</label>
+          <label class="sort-label">Sort by<select id="sort"><option value="year">Newest first</option><option value="name">Task name</option><option value="papers">Most participant papers</option><option value="coverage">Highest coverage ratio</option></select></label>
+          <button id="reset-filters" type="button" class="text-button">Reset filters</button>
+        </div>
+      </form>
+      <div id="totals" class="totals" aria-live="polite"><span>Choose a corpus to see its coverage.</span></div>
+      <div id="breakdown" class="breakdown" hidden></div>
+      <div id="welcome" class="welcome"><svg class="welcome-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M8 14h20l4 5h24v33H8zM8 26h48M18 35h14m-14 7h25"/></svg><h2>Start with the whole picture</h2><p>Open the corpus to compare collections and research fields, then choose a task to explore its papers and assets.</p><button class="button primary" id="open-folder-welcome" type="button">Open your final folder</button><p class="hint">Select the folder containing shared_tasks.jsonl.<br>No installation or upload required.</p></div>
+      <div class="list-heading"><h3>Shared tasks</h3><span id="result-count" role="status">No corpus loaded</span></div>
+      <div id="task-list" class="task-list"><div class="empty small">Choose a folder to see what’s inside.</div></div>
+    </section>
+    <section id="detail-page" class="detail-page" aria-label="Task detail page" hidden>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a id="back-overview" href="#overview">Back to corpus overview</a><span id="detail-context"></span></nav>
+      <div id="workspace" class="workspace" aria-label="Task details" tabindex="-1"></div>
+    </section>
+  </main>
+  <noscript>This browser needs JavaScript to read the corpus files.</noscript>
+</body>
+</html>

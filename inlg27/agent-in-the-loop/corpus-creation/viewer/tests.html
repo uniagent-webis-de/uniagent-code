@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Corpus browser tests</title>
+<h1>Corpus browser tests</h1><pre id="results">Running…</pre>
+<script src="corpus.js"></script>
+<script>
+const results = [];
+function test(name, run) {
+  try { run(); results.push(`PASS ${name}`); }
+  catch (error) { results.push(`FAIL ${name}: ${error.message}`); }
+}
+function assert(value, message = 'Assertion failed') { if (!value) throw Error(message); }
+const raw = '\n' + JSON.stringify({task_id:'one', task_name:'Question Answering', year:2020,
+  parent_venue:'SemEval', field:'NLP', overview:{title:'Overview', authors:['Zoë']},
+  participants:[{title:'A retrieval system', team_name:'Café', authors:['Jane Doe'], code_urls:['https://example.org/code']}]}) + '\r\n';
+test('JSONL accepts empty lines and preserves Unicode', () => {
+  const tasks = Corpus.parseTasks(raw); assert(tasks.length === 1); assert(tasks[0].participants[0].team_name === 'Café');
+});
+test('malformed JSONL identifies the line', () => {
+  try { Corpus.parseTasks(raw + '{broken}'); throw Error('Accepted invalid data'); }
+  catch (error) { assert(error.message.includes('line 3'), error.message); }
+});
+test('invalid records fail explicitly', () => {
+  try { Corpus.parseTasks('{"task_id":"bad"}'); throw Error('Accepted invalid record'); }
+  catch (error) { assert(error.message.includes('participants'), error.message); }
+});
+test('search includes participant authors, teams, and accents', () => {
+  const task = Corpus.parseTasks(raw)[0];
+  for (const q of ['jane doe', 'cafe', 'retrieval', 'zoe']) assert(Corpus.filterTasks([task], {query:q}).length === 1, q);
+  assert(Corpus.filterTasks([task], {query:'missing'}).length === 0);
+});
+test('filters combine without treating unknown years as zero', () => {
+  const tasks = Corpus.parseTasks(raw);
+  assert(Corpus.filterTasks(tasks, {venue:'SemEval', field:'NLP', from:'2020', to:'2020', code:true}).length === 1);
+  assert(Corpus.filterTasks(tasks, {venue:'TREC'}).length === 0);
+  assert(Corpus.filterTasks(tasks, {from:'2021'}).length === 0);
+  assert(Corpus.filterTasks([{...tasks[0], year:null}], {to:'2021'}).length === 0);
+});
+test('paths stay inside the final directory', () => {
+  assert(Corpus.localPath('data/final/a/papers/p/paper.pdf') === 'a/papers/p/paper.pdf');
+  assert(Corpus.localPath('final/a/overview/overview.pdf') === 'a/overview/overview.pdf');
+  for (const path of ['../../secret', 'data/intermediate/private.json', 'data/final/a/../secret', '/etc/passwd', 'https://example.com/a', 'data/final/a\\secret', 'data/final/%2e%2e/secret']) {
+    assert(Corpus.localPath(path) === null, path);
+  }
+});
+test('external links allow only HTTP and HTTPS', () => {
+  assert(Corpus.externalURL('https://example.org/repo'));
+  for (const value of ['javascript:alert(1)', 'data:text/html,bad', '/local', 'file:///tmp/x']) assert(Corpus.externalURL(value) === null);
+});
+test('overview counts papers, assets, fields, and years without inventing missing values', () => {
+  const first = Corpus.parseTasks(raw)[0];
+  first.overview.n_figures = 2;
+  first.participants[0].n_tables = 3;
+  const second = {...first, task_id:'two', parent_venue:'TREC', field:'IR', year:null,
+    overview:{}, participants:[]};
+  const summary = Corpus.summarizeTasks([first, second]);
+  assert(summary.tasks === 2 && summary.papers === 1 && summary.documents === 3);
+  assert(summary.figures === 2 && summary.tables === 3 && summary.codeTasks === 1);
+  assert(summary.firstYear === 2020 && summary.lastYear === 2020);
+  assert(summary.collections.find(item => item.value === 'TREC').count === 1);
+  assert(summary.fields.find(item => item.value === 'NLP').count === 1);
+  assert(summary.years.length === 1 && summary.years[0].count === 1);
+  const empty = Corpus.summarizeTasks([]);
+  assert(empty.tasks === 0 && empty.firstYear === null && empty.lastYear === null);
+});
+function report() {
+  document.querySelector('#results').textContent = results.join('\n');
+  document.title = results.some(result => result.startsWith('FAIL')) ? 'FAIL — Corpus browser tests' : `${results.length} passed — Corpus browser tests`;
+}
+report();
+if (['http:', 'https:'].includes(location.protocol)) {
+  document.title = 'Running integration check — Corpus browser tests';
+  const frame = document.createElement('iframe');
+  frame.src = 'index.html'; frame.hidden = true; frame.title = 'Integration check'; document.body.append(frame);
+  async function waitFor(check) {
+    const deadline = Date.now() + 15000;
+    while (!check()) {
+      if (Date.now() > deadline) throw Error('Timed out; serve corpus-creation with data/final available.');
+      await new Promise(resolve => setTimeout(resolve, 50));
+    }
+  }
+  (async () => {
+    try {
+      const doc = () => frame.contentDocument;
+      await waitFor(() => doc()?.querySelector('.task-button'));
+      const total = doc().querySelectorAll('.task-button').length;
+      assert(total > 0);
+      assert(!doc().querySelector('#overview-page').hidden, 'Overview must open first');
+      assert(doc().querySelector('#detail-page').hidden, 'Task reader must stay on the detail page');
+      assert(doc().querySelector('#breakdown').textContent.includes('Collections'));
+      const query = doc().querySelector('#query'); query.value = 'zzzz-no-matching-corpus-task-zzzz';
+      query.dispatchEvent(new frame.contentWindow.Event('input', {bubbles:true}));
+      await waitFor(() => doc().querySelector('#result-count').textContent.startsWith('0 of'));
+      assert(doc().querySelectorAll('.task-button').length === 0);
+      doc().querySelector('#reset-filters').click();
+      await waitFor(() => doc().querySelectorAll('.task-button').length === total);
+      assert(query.value === '');
+      query.value = doc().querySelector('.task-button').dataset.task;
+      query.dispatchEvent(new frame.contentWindow.Event('input', {bubbles:true}));
+      await waitFor(() => doc().querySelectorAll('.task-button').length === 1);
+      const filter = query.value;
+      doc().querySelector('.task-button').click();
+      await waitFor(() => !doc().querySelector('#detail-page').hidden);
+      assert(doc().querySelector('#overview-page').hidden);
+      assert(doc().querySelector('.task-header h2').textContent.length > 0);
+      assert(frame.contentWindow.location.hash.startsWith('#task='));
+      frame.contentWindow.history.back();
+      await waitFor(() => !doc().querySelector('#overview-page').hidden);
+      assert(query.value === filter, 'Back must preserve the filters');
+      assert(doc().querySelectorAll('.task-button').length === 1);
+      results.push(`PASS overview loads ${total} tasks, filters, opens details, and preserves filters on Back`);
+    } catch (error) { results.push(`FAIL served UI integration: ${error.message}`); }
+    finally { frame.remove(); report(); }
+  })();
+}
+</script></html>
