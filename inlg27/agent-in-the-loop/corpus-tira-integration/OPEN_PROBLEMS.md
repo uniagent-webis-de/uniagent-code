@@ -1,14 +1,14 @@
 # Open problems
 
-Status as of 2026-12-11. Resolve items, then strike them here and log the resolution in `LOG.md`.
+Status as of 2026-12-12. Resolve items, then strike them here and log the resolution in `LOG.md`.
 
 ## Blocked: OpenAlex budget exhausted (HTTP 429)
 The daily credit budget (1000 credits; a search costs 10, a filter query 1) ran out on 2026-12-11 around 08:50 and resets about 16 h later. Alternatively use an OpenAlex API key.
 
-- [ ] Resolve DOI-only ids in `task-overview-papers.json` to OpenAlex ids (`filter=doi:`).
+- [x] Resolve DOI-only ids in `task-overview-papers.json` to OpenAlex ids (done by `fetch_overview_citers.py`; DOIs kept in `dois`).
 - [ ] Resolve `sisap26` (no DOI/OpenAlex id yet; PDF: https://downloads.webis.de/publications/papers/aumueller_2026.pdf) by title.
-- [ ] Fetch citing papers of every overview paper (`filter=cites:<id1>|<id2>...`, all duplicate ids per paper), append to `papers-citing-tira.jsonl` with a `cites_overview` field (README pipeline step 3).
-- [ ] Add the overview papers themselves to the paper corpus with `type=overview`.
+- [x] Fetch citing papers of every overview paper: done 2026-12-12 with `fetch_overview_citers.py` (+2500 new works, 2693 papers have `cites_overview`; raw hits in `overview-citers-raw.jsonl`). Remaining: `sisap26` has no OpenAlex id (skipped). These works are not yet classified (`uses`/`cites`/`mentions`) nor matched to tasks/teams.
+- [ ] Add the overview papers themselves to the paper corpus with `type=overview` (they are skipped as citers, and only live in `task-overview-papers.json`).
 - [ ] Re-run `find_overview_candidates.py` for the 44 queries that fell back to Crossref and compare (it is resumable: delete those lines from `overview-candidates.jsonl` first).
 
 ## Tasks without an overview paper (`not_found`)
@@ -51,9 +51,9 @@ Find via ir-anthology, CEUR-WS, venue proceedings, the task `web` URL; user may 
 - [ ] Completeness report per task and year (README "Completeness checks").
 - [ ] Export to the corpus format / corpus viewer / ir-anthology; decide who owns the import.
 - [ ] Optional manual Google Scholar export as a supplement (no browser tool is available to the agent).
-- [~] dblp links (`dblp_key`, `dblp_url`, README pipeline step 5): done for 338/370 citing papers (192 ir-anthology, 82 dump DOI, 62 dump title, 2 dump prefix) and 58/63 overview papers (39 ir-anthology, 12 title, 1 prefix, 2 `preferred_clef`, 4 `manual`). Remaining:
-  - [ ] 32 citing papers and 1 overview paper (`uniagent26`, too new) have no dblp record by DOI/title/prefix. Mostly real gaps: the book "Literary Detective Work on the Computer" with 5 chapters, theses, non-IR journal articles, 2025/2026 papers not yet in dblp, 2014 CEUR notebooks under other titles. Decide whether book chapters/theses/off-topic articles stay in the corpus.
-  - [ ] 4 overview papers (Touché 2021-2023, 2025) stay `ambiguous` (several dblp records with the same title: CLEF LNCS vs CEUR); choose one or link all.
+- [~] dblp links (`dblp_key`, `dblp_url`, README pipeline step 5): done for 2242/2869 citing papers (674 ir-anthology, 1242 dump DOI, 289 dump title, 37 dump prefix) and 58/63 overview papers (39 ir-anthology, 11 title, 1 prefix, 2 `preferred_clef`, 4 `manual`; Touché 2021-2025 `ambiguous`). Remaining:
+  - [ ] 608 citing papers and 1 overview paper (`uniagent26`, too new) have no dblp record by DOI/title/prefix, plus 19 citing papers `ambiguous`. Largely real gaps (theses, preprints, journals not indexed in dblp, 2026 papers, CEUR notebooks under other titles); an earlier example: the book "Literary Detective Work on the Computer" with 5 chapters, theses, non-IR journal articles, 2025/2026 papers not yet in dblp, 2014 CEUR notebooks under other titles. Decide whether book chapters/theses/off-topic articles stay in the corpus.
+  - [ ] 5 overview papers (Touché 2021-2025) stay `ambiguous` (several dblp records with the same title: CLEF LNCS vs CEUR); choose one or link all.
   - [ ] `dblp_dump_title`, `dblp_dump_prefix` and `manual` links are not verified one by one; spot check a sample. Matches to `journals/corr` (arXiv) are used only if no other record has that title.
   - [ ] Re-run `link_dblp_dump.py` (needs the dump, see `LOG.md`) after new papers are added; it is idempotent for already linked papers.
 - [~] ir-anthology deep links (`ir_anthology_url`): first pass done by `link_ir_anthology.py` (title match; 192/374 citing papers, 39/63 overview papers linked). Remaining:

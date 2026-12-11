@@ -14,7 +14,8 @@
    "dblp_key": "conf/clef/JuolaS13",
    "dblp_url": "https://dblp.org/rec/conf/clef/JuolaS13",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan13-ap": {
    "title": "Overview of the Author Profiling Task at PAN 2013",
@@ -29,7 +30,8 @@
    "dblp_key": "conf/clef/PardoRKSI13",
    "dblp_url": "https://dblp.org/rec/conf/clef/PardoRKSI13",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan13-plag": {
    "title": "Overview of the 5th International Competition on Plagiarism Detection",
@@ -45,7 +47,8 @@
    "dblp_key": "conf/clef/PotthastHGTKRSS13",
    "dblp_url": "https://dblp.org/rec/conf/clef/PotthastHGTKRSS13",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan14-ap": {
    "title": "Overview of the 2nd Author Profiling Task at PAN 2014",
@@ -61,7 +64,8 @@
    "dblp_key": "conf/clef/PardoRCPTSVD14",
    "dblp_url": "https://dblp.org/rec/conf/clef/PardoRCPTSVD14",
    "dblp_match": "manual",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan15-ai": {
    "title": "Overview of the Author Identification Task at PAN 2015",
@@ -77,7 +81,8 @@
    "dblp_key": "conf/clef/StamatatosDVJLP15",
    "dblp_url": "https://dblp.org/rec/conf/clef/StamatatosDVJLP15",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan15-lab": {
    "title": "Overview of the PAN/CLEF 2015 Evaluation Lab",
@@ -92,7 +97,8 @@
    "dblp_key": "conf/clef/StamatatosPPRS15",
    "dblp_url": "https://dblp.org/rec/conf/clef/StamatatosPPRS15",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan16-lab": {
    "title": "Overview of PAN'16",
@@ -107,7 +113,8 @@
    "dblp_key": "conf/clef/RossoPPSTS16",
    "dblp_url": "https://dblp.org/rec/conf/clef/RossoPPSTS16",
    "dblp_match": "manual",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan16-ap": {
    "title": "Overview of the 4th Author Profiling Task at PAN 2016: Cross-genre Evaluations",
@@ -123,7 +130,8 @@
    "dblp_key": "conf/clef/PardoRVDPS16",
    "dblp_url": "https://dblp.org/rec/conf/clef/PardoRVDPS16",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan17-lab": {
    "title": "Overview of PAN'17: Author Identification, Author Profiling, and Author Obfuscation",
@@ -138,7 +146,8 @@
    "dblp_key": "conf/clef/PotthastRTSRS17",
    "dblp_url": "https://dblp.org/rec/conf/clef/PotthastRTSRS17",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan17-ap": {
    "title": "Overview of the 5th Author Profiling Task at PAN 2017: Gender and Language Variety Identification in Twitter",
@@ -153,7 +162,8 @@
    "dblp_key": "conf/clef/PardoRPS17",
    "dblp_url": "https://dblp.org/rec/conf/clef/PardoRPS17",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan17-ai": {
    "title": "Overview of the Author Identification Task at PAN-2017: Style Breach Detection and Author Clustering",
@@ -169,7 +179,8 @@
    "dblp_key": "conf/clef/TschuggnallSVDS17",
    "dblp_url": "https://dblp.org/rec/conf/clef/TschuggnallSVDS17",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan17-ao": {
    "title": "Overview of the Author Obfuscation Task at PAN 2017: Safety Evaluation Revisited",
@@ -184,7 +195,8 @@
    "dblp_key": "conf/clef/HagenPS17",
    "dblp_url": "https://dblp.org/rec/conf/clef/HagenPS17",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan18-lab": {
    "title": "Overview of PAN 2018: Author Identification, Author Profiling, and Author Obfuscation",
@@ -199,7 +211,8 @@
    "dblp_key": "conf/clef/StamatatosPTSKR18",
    "dblp_url": "https://dblp.org/rec/conf/clef/StamatatosPTSKR18",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan18-ap": {
    "title": "Overview of the 6th Author Profiling Task at PAN 2018: Multimodal Gender Identification in Twitter",
@@ -214,7 +227,8 @@
    "dblp_key": "conf/clef/PardoRMPS18",
    "dblp_url": "https://dblp.org/rec/conf/clef/PardoRMPS18",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan18-ai": {
    "title": "Overview of the Author Identification Task at PAN-2018: Cross-domain Authorship Attribution and Style Change Detection",
@@ -230,7 +244,8 @@
    "dblp_key": "conf/clef/KestemontTSDSSP18",
    "dblp_url": "https://dblp.org/rec/conf/clef/KestemontTSDSSP18",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan18-ao": {
    "title": "Overview of the Author Obfuscation Task at PAN 2018: A New Approach to Measuring Safety",
@@ -245,7 +260,8 @@
    "dblp_key": "conf/clef/PotthastSHS18",
    "dblp_url": "https://dblp.org/rec/conf/clef/PotthastSHS18",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan19-lab": {
    "title": "Overview of PAN 2019: Bots and Gender Profiling, Celebrity Profiling, Cross-Domain Authorship Attribution and Style Change Detection",
@@ -260,7 +276,8 @@
    "dblp_key": "conf/clef/DaelemansKMPPRS19",
    "dblp_url": "https://dblp.org/rec/conf/clef/DaelemansKMPPRS19",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan19-ap": {
    "title": "Overview of the 7th Author Profiling Task at PAN 2019: Bots and Gender Profiling in Twitter",
@@ -275,7 +292,8 @@
    "dblp_key": "conf/clef/RangelR19",
    "dblp_url": "https://dblp.org/rec/conf/clef/RangelR19",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan19-cp": {
    "title": "Overview of the Celebrity Profiling Task at PAN 2019",
@@ -290,7 +308,8 @@
    "dblp_key": "conf/clef/WiegmannSP19",
    "dblp_url": "https://dblp.org/rec/conf/clef/WiegmannSP19",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan19-aa": {
    "title": "Overview of the Cross-domain Authorship Attribution Task at PAN 2019",
@@ -306,7 +325,8 @@
    "dblp_key": "conf/clef/KestemontSMDPS19",
    "dblp_url": "https://dblp.org/rec/conf/clef/KestemontSMDPS19",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan19-scd": {
    "title": "Overview of the Style Change Detection Task at PAN 2019",
@@ -321,7 +341,8 @@
    "dblp_key": "conf/clef/ZangerleTSSP19",
    "dblp_url": "https://dblp.org/rec/conf/clef/ZangerleTSSP19",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan20-lab": {
    "title": "Overview of PAN 2020: Authorship Verification, Celebrity Profiling, Profiling Fake News Spreaders on Twitter, and Style Change Detection",
@@ -336,7 +357,8 @@
    "dblp_key": "conf/clef/BevendorffGGKMM20",
    "dblp_url": "https://dblp.org/rec/conf/clef/BevendorffGGKMM20",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan20-ap": {
    "title": "Overview of the 8th Author Profiling Task at PAN 2020: Profiling Fake News Spreaders on Twitter",
@@ -351,7 +373,8 @@
    "dblp_key": "conf/clef/PardoGGR20",
    "dblp_url": "https://dblp.org/rec/conf/clef/PardoGGR20",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan20-av": {
    "title": "Overview of the Cross-Domain Authorship Verification Task at PAN 2020",
@@ -367,7 +390,8 @@
    "dblp_key": "conf/clef/KestemontMMBWSP20",
    "dblp_url": "https://dblp.org/rec/conf/clef/KestemontMMBWSP20",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan21-lab": {
    "title": "Overview of PAN 2021: Authorship Verification, Profiling Hate Speech Spreaders on Twitter, and Style Change Detection",
@@ -383,7 +407,8 @@
    "dblp_key": "conf/clef/BevendorffCSKMM21",
    "dblp_url": "https://dblp.org/rec/conf/clef/BevendorffCSKMM21",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan21-hsp": {
    "title": "Profiling Hate Speech Spreaders on Twitter Task at PAN 2021",
@@ -398,7 +423,8 @@
    "dblp_key": "conf/clef/RangelSCFR21",
    "dblp_url": "https://dblp.org/rec/conf/clef/RangelSCFR21",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan22-lab": {
    "title": "Overview of PAN 2022: Authorship Verification, Profiling Irony and Stereotype Spreaders, and Style Change Detection",
@@ -414,7 +440,8 @@
    "dblp_key": "conf/clef/BevendorffCFHKK22",
    "dblp_url": "https://dblp.org/rec/conf/clef/BevendorffCFHKK22",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan22-irostereo": {
    "title": "Profiling Irony and Stereotype Spreaders on Twitter: PAN Shared Task (IROSTEREO) 2022",
@@ -429,7 +456,8 @@
    "dblp_key": "conf/clef/SanchezO22",
    "dblp_url": "https://dblp.org/rec/conf/clef/SanchezO22",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan22-scd": {
    "title": "Overview of the Style Change Detection Task at PAN 2022",
@@ -444,7 +472,8 @@
    "dblp_key": "conf/clef/ZangerleMP022",
    "dblp_url": "https://dblp.org/rec/conf/clef/ZangerleMP022",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan23-lab": {
    "title": "Overview of PAN 2023: Authorship Verification, Multi-author Writing Style Analysis, Profiling Cryptocurrency Influencers, and Trigger Detection",
@@ -460,7 +489,8 @@
    "dblp_key": "conf/clef/BevendorffBCFFHKMPPRRSSWWZ23",
    "dblp_url": "https://dblp.org/rec/conf/clef/BevendorffBCFFHKMPPRRSSWWZ23",
    "dblp_match": "preferred_clef",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan24-lab": {
    "title": "Overview of PAN 2024: Multi-author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification",
@@ -476,7 +506,8 @@
    "dblp_key": "conf/clef/AyeleBBCCDEFFKMMMPPRRRS24",
    "dblp_url": "https://dblp.org/rec/conf/clef/AyeleBBCCDEFFKMMMPPRRRS24",
    "dblp_match": "preferred_clef",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan24-detox": {
    "title": "Overview of the Multilingual Text Detoxification Task at PAN 2024",
@@ -491,7 +522,8 @@
    "dblp_key": "conf/clef/DementievaMBAR024",
    "dblp_url": "https://dblp.org/rec/conf/clef/DementievaMBAR024",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan25-lab": {
    "title": "Overview of PAN 2025: (Voight-Kampff) Generative AI Detection, Multilingual Text Detoxification, Multi-author Writing Style Analysis, and Generative Plagiarism Detection",
@@ -507,7 +539,8 @@
    "dblp_key": "conf/clef/BevendorffDFGGKMNPPSSSW25",
    "dblp_url": "https://dblp.org/rec/conf/clef/BevendorffDFGGKMNPPSSSW25",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan25-plag": {
    "title": "Overview of the Plagiarism Detection Task at PAN 2025",
@@ -522,7 +555,8 @@
    "dblp_key": "conf/clef/GreinerPetterFWRGAP25",
    "dblp_url": "https://dblp.org/rec/conf/clef/GreinerPetterFWRGAP25",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan26-lab": {
    "title": "Overview of PAN 2026: Voight-Kampff Generative AI Detection, Text Watermarking, Multi-author Writing Style Analysis, and Generative Plagiarism Detection",
@@ -538,7 +572,8 @@
    "dblp_key": "conf/clef/BevendorffFGJMNPPSTWZ26",
    "dblp_url": "https://dblp.org/rec/conf/clef/BevendorffFGJMNPPSTWZ26",
    "dblp_match": "manual",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "pan26-plag": {
    "title": "Overview of the Plagiarism Detection Task at PAN 2026",
@@ -553,7 +588,8 @@
    "dblp_key": "conf/clef/Greiner-PetterW26",
    "dblp_url": "https://dblp.org/rec/conf/clef/Greiner-PetterW26",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "touche20": {
    "title": "Overview of Touché 2020: Argument Retrieval",
@@ -568,7 +604,8 @@
    "dblp_key": "conf/clef/BondarenkoFBGAP20a",
    "dblp_url": "https://dblp.org/rec/conf/clef/BondarenkoFBGAP20a",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "touche21": {
    "title": "Overview of Touché 2021: Argument Retrieval",
@@ -590,7 +627,8 @@
    "dblp_candidates": [
     "https://dblp.org/rec/conf/clef/BondarenkoGFBAP21",
     "https://dblp.org/rec/conf/clef/BondarenkoGFBAP21a"
-   ]
+   ],
+   "dois": []
   },
   "touche22": {
    "title": "Overview of Touché 2022: Argument Retrieval",
@@ -612,7 +650,8 @@
    "dblp_candidates": [
     "https://dblp.org/rec/conf/clef/BondarenkoFKSGB22",
     "https://dblp.org/rec/conf/clef/BondarenkoFKSGB22a"
-   ]
+   ],
+   "dois": []
   },
   "touche23": {
    "title": "Overview of Touché 2023: Argument and Causal Retrieval",
@@ -634,7 +673,8 @@
    "dblp_candidates": [
     "https://dblp.org/rec/conf/clef/0001FKSBRHLR0PH23",
     "https://dblp.org/rec/conf/clef/BondarenkoFKSBRHLRSPH23"
-   ]
+   ],
+   "dois": []
   },
   "touche24": {
    "title": "Overview of Touché 2024: Argumentation Systems",
@@ -651,10 +691,15 @@
     "https://ir.webis.de/anthology/publications/rec+conf+clef+KieselCHFALEHKLMMMRSSWP24",
     "https://ir.webis.de/anthology/publications/rec+conf+ecir+KieselCHFALEHKLMMMRSSWPS24"
    ],
-   "dblp_key": "conf/ecir/KieselCHFALEHKLMMMRSSWPS24",
-   "dblp_url": "https://dblp.org/rec/conf/ecir/KieselCHFALEHKLMMMRSSWPS24",
-   "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_key": null,
+   "dblp_url": null,
+   "dblp_match": "ambiguous",
+   "dblp_candidates": [
+    "https://dblp.org/rec/conf/clef/KieselCHFALEHKL24",
+    "https://dblp.org/rec/conf/clef/KieselCHFALEHKLMMMRSSWP24",
+    "https://dblp.org/rec/conf/ecir/KieselCHFALEHKLMMMRSSWPS24"
+   ],
+   "dois": []
   },
   "touche25": {
    "title": "Overview of Touché 2025: Argumentation Systems",
@@ -676,7 +721,8 @@
    "dblp_candidates": [
     "https://dblp.org/rec/conf/clef/KieselCGHHFHAAEHKLMMMSW25",
     "https://dblp.org/rec/conf/clef/KieselCGHHFHAAEHKLMMMSW25a"
-   ]
+   ],
+   "dois": []
   },
   "touche26": {
    "title": "Overview of Touché 2026: Argumentation Systems",
@@ -693,7 +739,8 @@
    "dblp_key": "conf/clef/KieselFHHHFBMPRZDHPS26",
    "dblp_url": "https://dblp.org/rec/conf/clef/KieselFHHHFBMPRZDHPS26",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "clickbait17": {
    "title": "The Clickbait Challenge 2017: Towards a Regression Model for Clickbait Strength",
@@ -708,7 +755,8 @@
    "dblp_key": "journals/corr/abs-1812-10847",
    "dblp_url": "https://dblp.org/rec/journals/corr/abs-1812-10847",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "semeval23-5": {
    "title": "SemEval-2023 Task 5: Clickbait Spoiling",
@@ -723,7 +771,8 @@
    "dblp_key": "conf/semeval/Frobe0GHP23",
    "dblp_url": "https://dblp.org/rec/conf/semeval/Frobe0GHP23",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "semeval23-4": {
    "title": "SemEval-2023 Task 4: ValueEval: Identification of Human Values Behind Arguments",
@@ -738,7 +787,8 @@
    "dblp_key": "conf/semeval/KieselAMHHW023",
    "dblp_url": "https://dblp.org/rec/conf/semeval/KieselAMHHW023",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "semeval19-4": {
    "title": "SemEval-2019 Task 4: Hyperpartisan News Detection",
@@ -753,13 +803,14 @@
    "dblp_key": "conf/semeval/KieselMSVACSP19",
    "dblp_url": "https://dblp.org/rec/conf/semeval/KieselMSVACSP19",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "conll16-sdp": {
    "title": "CoNLL 2016 Shared Task on Multilingual Shallow Discourse Parsing",
    "year": 2016,
    "ids": [
-    "10.18653/v1/k16-2001"
+    "W2516976960"
    ],
    "confidence": "confirmed",
    "ir_anthology_url": null,
@@ -768,13 +819,16 @@
    "dblp_key": "conf/conll/XueNPRWWW16",
    "dblp_url": "https://dblp.org/rec/conf/conll/XueNPRWWW16",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.18653/v1/k16-2001"
+   ]
   },
   "wsdm17": {
    "title": "WSDM Cup 2017",
    "year": 2017,
    "ids": [
-    "10.1145/3018661.3022762"
+    "W2584097675"
    ],
    "confidence": "uncertain",
    "ir_anthology_url": null,
@@ -783,13 +837,16 @@
    "dblp_key": "conf/wsdm/HeindorfPBBH17",
    "dblp_url": "https://dblp.org/rec/conf/wsdm/HeindorfPBBH17",
    "dblp_match": "manual",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1145/3018661.3022762"
+   ]
   },
   "splc19-sampling": {
    "title": "Product Sampling for Product Lines",
    "year": 2019,
    "ids": [
-    "10.1145/3336294.3336322"
+    "W2967034934"
    ],
    "confidence": "uncertain",
    "ir_anthology_url": null,
@@ -798,13 +855,16 @@
    "dblp_key": "conf/splc/PettTRKLS19",
    "dblp_url": "https://dblp.org/rec/conf/splc/PettTRKLS19",
    "dblp_match": "dblp_dump_prefix",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1145/3336294.3336322"
+   ]
   },
   "reneuir24": {
    "title": "ReNeuIR at SIGIR 2024: The Third Workshop on Reaching Efficiency in Neural Information Retrieval",
    "year": 2024,
    "ids": [
-    "10.1145/3626772.3657994"
+    "W4400529849"
    ],
    "confidence": "uncertain",
    "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+sigir+FrobeM0NP24",
@@ -813,13 +873,16 @@
    "dblp_key": "conf/sigir/FrobeM0NP24",
    "dblp_url": "https://dblp.org/rec/conf/sigir/FrobeM0NP24",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1145/3626772.3657994"
+   ]
   },
   "longeval25": {
    "title": "LongEval at CLEF 2025: Longitudinal Evaluation of IR Systems on Web and Scientific Data",
    "year": 2025,
    "ids": [
-    "10.1007/978-3-032-04354-2_20"
+    "W4413922029"
    ],
    "confidence": "uncertain",
    "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+CancellieriEFFGSGIKKMPP25",
@@ -828,13 +891,16 @@
    "dblp_key": "conf/clef/CancellieriEFFGSGIKKMPP25",
    "dblp_url": "https://dblp.org/rec/conf/clef/CancellieriEFFGSGIKKMPP25",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1007/978-3-032-04354-2_20"
+   ]
   },
   "longeval26": {
    "title": "Overview of the CLEF 2026 LongEval Lab on Longitudinal Evaluation of Model Performance",
    "year": 2026,
    "ids": [
-    "10.1007/978-3-032-39150-6_32"
+    "W7213784591"
    ],
    "confidence": "confirmed",
    "ir_anthology_url": null,
@@ -843,13 +909,16 @@
    "dblp_key": "conf/clef/BouarabaBCEFGGIKKKMPPSS26",
    "dblp_url": "https://dblp.org/rec/conf/clef/BouarabaBCEFGGIKKKMPPSS26",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1007/978-3-032-39150-6_32"
+   ]
   },
   "scai-qrecc": {
    "title": "SCAI-QReCC Shared Task on Conversational Question Answering",
    "year": 2022,
    "ids": [
-    "10.63317/2vfwjvq8ctuz"
+    "W4221161352"
    ],
    "confidence": "confirmed",
    "ir_anthology_url": null,
@@ -858,7 +927,10 @@
    "dblp_key": "conf/lrec/VakulenkoKF22",
    "dblp_url": "https://dblp.org/rec/conf/lrec/VakulenkoKF22",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.63317/2vfwjvq8ctuz"
+   ]
   },
   "up2date": {
    "title": "UP2DATE: Shared Task on Systematic Review Updates",
@@ -873,7 +945,8 @@
    "dblp_key": "conf/scolia/AchkarGPES26",
    "dblp_url": "https://dblp.org/rec/conf/scolia/AchkarGPES26",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "sisap26": {
    "title": "Overview of the SISAP 2026 Indexing Challenge: k-NN Graphs, LLM Workloads, and Sparse Embeddings",
@@ -888,13 +961,14 @@
    "dblp_key": "conf/sisap/AumullerFMT26",
    "dblp_url": "https://dblp.org/rec/conf/sisap/AumullerFMT26",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "wows24": {
    "title": "The First International Workshop on Open Web Search (WOWS)",
    "year": 2024,
    "ids": [
-    "10.1007/978-3-031-56069-9_58"
+    "W4393090057"
    ],
    "confidence": "uncertain",
    "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+ecir+FarzanaFGHHPZ24",
@@ -903,13 +977,16 @@
    "dblp_key": "conf/ecir/FarzanaFGHHPZ24",
    "dblp_url": "https://dblp.org/rec/conf/ecir/FarzanaFGHHPZ24",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1007/978-3-031-56069-9_58"
+   ]
   },
   "wows25": {
    "title": "The Second International Workshop on Open Web Search (WOWS)",
    "year": 2025,
    "ids": [
-    "10.1007/978-3-031-88720-8_55"
+    "W4409166210"
    ],
    "confidence": "uncertain",
    "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+ecir+FarzanaFGHHPVZ25",
@@ -918,13 +995,16 @@
    "dblp_key": "conf/ecir/FarzanaFGHHPVZ25",
    "dblp_url": "https://dblp.org/rec/conf/ecir/FarzanaFGHHPVZ25",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1007/978-3-031-88720-8_55"
+   ]
   },
   "wows26": {
    "title": "The Third International Workshop on Open Web Search (WOWS)",
    "year": 2026,
    "ids": [
-    "10.1007/978-3-032-21324-2_20"
+    "W7140076427"
    ],
    "confidence": "uncertain",
    "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+ecir+CaspariFHGHHPVZ26",
@@ -933,13 +1013,16 @@
    "dblp_key": "conf/ecir/CaspariFHGHHPVZ26",
    "dblp_url": "https://dblp.org/rec/conf/ecir/CaspariFHGHHPVZ26",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1007/978-3-032-21324-2_20"
+   ]
   },
   "uniagent26": {
    "title": "A Shared Task on Agentic AI in University Administration",
    "year": 2026,
    "ids": [
-    "10.1145/3799682.3842658"
+    "W7225082074"
    ],
    "confidence": "confirmed",
    "ir_anthology_url": null,
@@ -948,7 +1031,10 @@
    "dblp_key": null,
    "dblp_url": null,
    "dblp_match": "none",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1145/3799682.3842658"
+   ]
   },
   "touche23-valueeval": {
    "title": "The Touché23-ValueEval Dataset for Identifying Human Values behind Arguments",
@@ -960,16 +1046,17 @@
    "ir_anthology_url": null,
    "ir_anthology_match": "none",
    "ir_anthology_candidates": [],
-   "dblp_key": "journals/corr/abs-2301-13771",
-   "dblp_url": "https://dblp.org/rec/journals/corr/abs-2301-13771",
+   "dblp_key": "conf/coling/MirzakhmedovaKA24",
+   "dblp_url": "https://dblp.org/rec/conf/coling/MirzakhmedovaKA24",
    "dblp_match": "dblp_dump_title",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": []
   },
   "aql": {
    "title": "The Archive Query Log: Mining Millions of Search Result Pages of Hundreds of Search Engines from 25 Years of Web Archives",
    "year": 2023,
    "ids": [
-    "10.1145/3539618.3591890"
+    "W4384890971"
    ],
    "confidence": "confirmed",
    "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+sigir+ReimerSFGS0HP23",
@@ -978,13 +1065,16 @@
    "dblp_key": "conf/sigir/ReimerSFGS0HP23",
    "dblp_url": "https://dblp.org/rec/conf/sigir/ReimerSFGS0HP23",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1145/3539618.3591890"
+   ]
   },
   "tirex": {
    "title": "The Information Retrieval Experiment Platform",
    "year": 2023,
    "ids": [
-    "10.1145/3539618.3591888"
+    "W4378945316"
    ],
    "confidence": "confirmed",
    "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+sigir+FrobeRMDRB0HP23",
@@ -993,7 +1083,10 @@
    "dblp_key": "conf/sigir/FrobeRMDRB0HP23",
    "dblp_url": "https://dblp.org/rec/conf/sigir/FrobeRMDRB0HP23",
    "dblp_match": "ir_anthology",
-   "dblp_candidates": []
+   "dblp_candidates": [],
+   "dois": [
+    "10.1145/3539618.3591888"
+   ]
   }
  },
  "tasks": {
