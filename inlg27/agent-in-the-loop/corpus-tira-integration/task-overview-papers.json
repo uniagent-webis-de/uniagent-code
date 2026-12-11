@@ -1,0 +1,1241 @@
+{
+ "_readme": "Manual review of overview-candidates.jsonl (2026-12-11). 'papers' holds overview papers keyed by a short key; 'ids' are OpenAlex ids (W...) or DOIs (10....) - several ids = duplicate OpenAlex records of the same work. 'confidence': confirmed / uncertain. 'tasks' maps every TIRA task_id to status (overview | related_only | not_found | no_overview_course_or_test | pending) and paper keys. 'related' = resource/workshop papers that are not overviews. not_found tasks still need to be resolved (ir-anthology, CEUR-WS, venue proceedings).",
+ "papers": {
+  "pan13-ai": {
+   "title": "Overview of the Author Identification Task at PAN 2013",
+   "year": 2013,
+   "ids": [
+    "W2915998928"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+JuolaS13",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan13-ap": {
+   "title": "Overview of the Author Profiling Task at PAN 2013",
+   "year": 2013,
+   "ids": [
+    "W7239491517"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+PardoRKSI13",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan13-plag": {
+   "title": "Overview of the 5th International Competition on Plagiarism Detection",
+   "year": 2013,
+   "ids": [
+    "W7209631642",
+    "W7209106179"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+PotthastHGTKRSS13",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan14-ap": {
+   "title": "Overview of the 2nd Author Profiling Task at PAN 2014",
+   "year": 2014,
+   "ids": [
+    "W2140907953",
+    "W7236553117"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "pan15-ai": {
+   "title": "Overview of the Author Identification Task at PAN 2015",
+   "year": 2015,
+   "ids": [
+    "W2187238335",
+    "W7236555553"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+StamatatosDVJLP15",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan15-lab": {
+   "title": "Overview of the PAN/CLEF 2015 Evaluation Lab",
+   "year": 2015,
+   "ids": [
+    "W1757621696"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+StamatatosPPRS15",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan16-lab": {
+   "title": "Overview of PAN'16",
+   "year": 2016,
+   "ids": [
+    "W2515119766"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "pan16-ap": {
+   "title": "Overview of the 4th Author Profiling Task at PAN 2016: Cross-genre Evaluations",
+   "year": 2016,
+   "ids": [
+    "W2575864632",
+    "W7236514593"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+PardoRVDPS16",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan17-lab": {
+   "title": "Overview of PAN'17: Author Identification, Author Profiling, and Author Obfuscation",
+   "year": 2017,
+   "ids": [
+    "W2910635346"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+PotthastRTSRS17",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan17-ap": {
+   "title": "Overview of the 5th Author Profiling Task at PAN 2017: Gender and Language Variety Identification in Twitter",
+   "year": 2017,
+   "ids": [
+    "W2752530998"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+PardoRPS17",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan17-ai": {
+   "title": "Overview of the Author Identification Task at PAN-2017: Style Breach Detection and Author Clustering",
+   "year": 2017,
+   "ids": [
+    "W2753850452",
+    "W7236524425"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+TschuggnallSVDS17",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan17-ao": {
+   "title": "Overview of the Author Obfuscation Task at PAN 2017: Safety Evaluation Revisited",
+   "year": 2017,
+   "ids": [
+    "W2752174485"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+HagenPS17",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan18-lab": {
+   "title": "Overview of PAN 2018: Author Identification, Author Profiling, and Author Obfuscation",
+   "year": 2018,
+   "ids": [
+    "W2753083077"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+StamatatosPTSKR18",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan18-ap": {
+   "title": "Overview of the 6th Author Profiling Task at PAN 2018: Multimodal Gender Identification in Twitter",
+   "year": 2018,
+   "ids": [
+    "W2889057516"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+PardoRMPS18",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan18-ai": {
+   "title": "Overview of the Author Identification Task at PAN-2018: Cross-domain Authorship Attribution and Style Change Detection",
+   "year": 2018,
+   "ids": [
+    "W2889194293",
+    "W7236537548"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+KestemontTSDSSP18",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan18-ao": {
+   "title": "Overview of the Author Obfuscation Task at PAN 2018: A New Approach to Measuring Safety",
+   "year": 2018,
+   "ids": [
+    "W2888789950"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+PotthastSHS18",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan19-lab": {
+   "title": "Overview of PAN 2019: Bots and Gender Profiling, Celebrity Profiling, Cross-Domain Authorship Attribution and Style Change Detection",
+   "year": 2019,
+   "ids": [
+    "W2971209709"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+DaelemansKMPPRS19",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan19-ap": {
+   "title": "Overview of the 7th Author Profiling Task at PAN 2019: Bots and Gender Profiling in Twitter",
+   "year": 2019,
+   "ids": [
+    "W2966657483"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+RangelR19",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan19-cp": {
+   "title": "Overview of the Celebrity Profiling Task at PAN 2019",
+   "year": 2019,
+   "ids": [
+    "W2965919783"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+WiegmannSP19",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan19-aa": {
+   "title": "Overview of the Cross-domain Authorship Attribution Task at PAN 2019",
+   "year": 2019,
+   "ids": [
+    "W2965805068",
+    "W7236532702"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+KestemontSMDPS19",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan19-scd": {
+   "title": "Overview of the Style Change Detection Task at PAN 2019",
+   "year": 2019,
+   "ids": [
+    "W2964505715"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+ZangerleTSSP19",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan20-lab": {
+   "title": "Overview of PAN 2020: Authorship Verification, Celebrity Profiling, Profiling Fake News Spreaders on Twitter, and Style Change Detection",
+   "year": 2020,
+   "ids": [
+    "W3085984954"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+BevendorffGGKMM20",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan20-ap": {
+   "title": "Overview of the 8th Author Profiling Task at PAN 2020: Profiling Fake News Spreaders on Twitter",
+   "year": 2020,
+   "ids": [
+    "W3094889889"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+PardoGGR20",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan20-av": {
+   "title": "Overview of the Cross-Domain Authorship Verification Task at PAN 2020",
+   "year": 2020,
+   "ids": [
+    "W3097797955",
+    "W7236522547"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+KestemontMMBWSP20",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan21-lab": {
+   "title": "Overview of PAN 2021: Authorship Verification, Profiling Hate Speech Spreaders on Twitter, and Style Change Detection",
+   "year": 2021,
+   "ids": [
+    "W3204841898",
+    "W3144301504"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+BevendorffCSKMM21",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan21-hsp": {
+   "title": "Profiling Hate Speech Spreaders on Twitter Task at PAN 2021",
+   "year": 2021,
+   "ids": [
+    "W3198122208"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+RangelSCFR21",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan22-lab": {
+   "title": "Overview of PAN 2022: Authorship Verification, Profiling Irony and Stereotype Spreaders, and Style Change Detection",
+   "year": 2022,
+   "ids": [
+    "W4292939397",
+    "W4226460593"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+BevendorffCFHKK22",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan22-irostereo": {
+   "title": "Profiling Irony and Stereotype Spreaders on Twitter: PAN Shared Task (IROSTEREO) 2022",
+   "year": 2022,
+   "ids": [
+    "W7239566853"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+SanchezO22",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan22-scd": {
+   "title": "Overview of the Style Change Detection Task at PAN 2022",
+   "year": 2022,
+   "ids": [
+    "W7239576805"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+ZangerleMP022",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan23-lab": {
+   "title": "Overview of PAN 2023: Authorship Verification, Multi-author Writing Style Analysis, Profiling Cryptocurrency Influencers, and Trigger Detection",
+   "year": 2023,
+   "ids": [
+    "W4386587828",
+    "W4327499383"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "pan24-lab": {
+   "title": "Overview of PAN 2024: Multi-author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification",
+   "year": 2024,
+   "ids": [
+    "W4392964409",
+    "W4402634981"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "pan24-detox": {
+   "title": "Overview of the Multilingual Text Detoxification Task at PAN 2024",
+   "year": 2024,
+   "ids": [
+    "W7239483544"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+DementievaMBAR024",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan25-lab": {
+   "title": "Overview of PAN 2025: (Voight-Kampff) Generative AI Detection, Multilingual Text Detoxification, Multi-author Writing Style Analysis, and Generative Plagiarism Detection",
+   "year": 2025,
+   "ids": [
+    "W4409166760",
+    "W4413942309"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+BevendorffDFGGKMNPPSSSW25",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan25-plag": {
+   "title": "Overview of the Plagiarism Detection Task at PAN 2025",
+   "year": 2025,
+   "ids": [
+    "W4415317254"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+GreinerPetterFWRGAP25",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "pan26-lab": {
+   "title": "Overview of PAN 2026: Voight-Kampff Generative AI Detection, Text Watermarking, Multi-author Writing Style Analysis, and Generative Plagiarism Detection",
+   "year": 2026,
+   "ids": [
+    "W7128648077",
+    "W7140134870"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "pan26-plag": {
+   "title": "Overview of the Plagiarism Detection Task at PAN 2026",
+   "year": 2026,
+   "ids": [
+    "W7235402429"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "touche20": {
+   "title": "Overview of Touché 2020: Argument Retrieval",
+   "year": 2020,
+   "ids": [
+    "W3085914694"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+BondarenkoFBGAP20a",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "touche21": {
+   "title": "Overview of Touché 2021: Argument Retrieval",
+   "year": 2021,
+   "ids": [
+    "W3158192345",
+    "W3149308051"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "ambiguous",
+   "ir_anthology_candidates": [
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+BondarenkoGFBAP21",
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+BondarenkoGFBAP21a"
+   ]
+  },
+  "touche22": {
+   "title": "Overview of Touché 2022: Argument Retrieval",
+   "year": 2022,
+   "ids": [
+    "W4292939163",
+    "W4225470150"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "ambiguous",
+   "ir_anthology_candidates": [
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+BondarenkoFKSGB22",
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+BondarenkoFKSGB22a"
+   ]
+  },
+  "touche23": {
+   "title": "Overview of Touché 2023: Argument and Causal Retrieval",
+   "year": 2023,
+   "ids": [
+    "W4386589017",
+    "W4327498761"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "ambiguous",
+   "ir_anthology_candidates": [
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+0001FKSBRHLR0PH23",
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+BondarenkoFKSBRHLRSPH23"
+   ]
+  },
+  "touche24": {
+   "title": "Overview of Touché 2024: Argumentation Systems",
+   "year": 2024,
+   "ids": [
+    "W4393074080",
+    "W4402635195"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "ambiguous",
+   "ir_anthology_candidates": [
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+KieselCHFALEHKL24",
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+KieselCHFALEHKLMMMRSSWP24",
+    "https://ir.webis.de/anthology/publications/rec+conf+ecir+KieselCHFALEHKLMMMRSSWPS24"
+   ]
+  },
+  "touche25": {
+   "title": "Overview of Touché 2025: Argumentation Systems",
+   "year": 2025,
+   "ids": [
+    "W4413922077",
+    "W4409166601"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "ambiguous",
+   "ir_anthology_candidates": [
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+KieselCGHHFHAAEHKLMMMSW25",
+    "https://ir.webis.de/anthology/publications/rec+conf+clef+KieselCGHHFHAAEHKLMMMSW25a"
+   ]
+  },
+  "touche26": {
+   "title": "Overview of Touché 2026: Argumentation Systems",
+   "year": 2026,
+   "ids": [
+    "W7140147804",
+    "W7213755750",
+    "W7239462350"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "clickbait17": {
+   "title": "The Clickbait Challenge 2017: Towards a Regression Model for Clickbait Strength",
+   "year": 2018,
+   "ids": [
+    "W2907324027"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "semeval23-5": {
+   "title": "SemEval-2023 Task 5: Clickbait Spoiling",
+   "year": 2023,
+   "ids": [
+    "W4385571334"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "semeval23-4": {
+   "title": "SemEval-2023 Task 4: ValueEval: Identification of Human Values Behind Arguments",
+   "year": 2023,
+   "ids": [
+    "W4385571883"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "semeval19-4": {
+   "title": "SemEval-2019 Task 4: Hyperpartisan News Detection",
+   "year": 2019,
+   "ids": [
+    "W2955041501"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "conll16-sdp": {
+   "title": "CoNLL 2016 Shared Task on Multilingual Shallow Discourse Parsing",
+   "year": 2016,
+   "ids": [
+    "10.18653/v1/k16-2001"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "wsdm17": {
+   "title": "WSDM Cup 2017",
+   "year": 2017,
+   "ids": [
+    "10.1145/3018661.3022762"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "splc19-sampling": {
+   "title": "Product Sampling for Product Lines",
+   "year": 2019,
+   "ids": [
+    "10.1145/3336294.3336322"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "reneuir24": {
+   "title": "ReNeuIR at SIGIR 2024: The Third Workshop on Reaching Efficiency in Neural Information Retrieval",
+   "year": 2024,
+   "ids": [
+    "10.1145/3626772.3657994"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+sigir+FrobeM0NP24",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "longeval25": {
+   "title": "LongEval at CLEF 2025: Longitudinal Evaluation of IR Systems on Web and Scientific Data",
+   "year": 2025,
+   "ids": [
+    "10.1007/978-3-032-04354-2_20"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+clef+CancellieriEFFGSGIKKMPP25",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "longeval26": {
+   "title": "Overview of the CLEF 2026 LongEval Lab on Longitudinal Evaluation of Model Performance",
+   "year": 2026,
+   "ids": [
+    "10.1007/978-3-032-39150-6_32"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "scai-qrecc": {
+   "title": "SCAI-QReCC Shared Task on Conversational Question Answering",
+   "year": 2022,
+   "ids": [
+    "10.63317/2vfwjvq8ctuz"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "up2date": {
+   "title": "UP2DATE: Shared Task on Systematic Review Updates",
+   "year": 2026,
+   "ids": [
+    "W7162776981"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+scolia+AchkarGPES26",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "sisap26": {
+   "title": "Overview of the SISAP 2026 Indexing Challenge: k-NN Graphs, LLM Workloads, and Sparse Embeddings",
+   "year": 2026,
+   "ids": [],
+   "pdf_url": "https://downloads.webis.de/publications/papers/aumueller_2026.pdf",
+   "confidence": "confirmed",
+   "note": "provided by the user; no DOI/OpenAlex id yet, resolve by title once OpenAlex credits are available",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "wows24": {
+   "title": "The First International Workshop on Open Web Search (WOWS)",
+   "year": 2024,
+   "ids": [
+    "10.1007/978-3-031-56069-9_58"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+ecir+FarzanaFGHHPZ24",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "wows25": {
+   "title": "The Second International Workshop on Open Web Search (WOWS)",
+   "year": 2025,
+   "ids": [
+    "10.1007/978-3-031-88720-8_55"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+ecir+FarzanaFGHHPVZ25",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "wows26": {
+   "title": "The Third International Workshop on Open Web Search (WOWS)",
+   "year": 2026,
+   "ids": [
+    "10.1007/978-3-032-21324-2_20"
+   ],
+   "confidence": "uncertain",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+ecir+CaspariFHGHHPVZ26",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "uniagent26": {
+   "title": "A Shared Task on Agentic AI in University Administration",
+   "year": 2026,
+   "ids": [
+    "10.1145/3799682.3842658"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "touche23-valueeval": {
+   "title": "The Touché23-ValueEval Dataset for Identifying Human Values behind Arguments",
+   "year": 2024,
+   "ids": [
+    "W7131862832"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": null,
+   "ir_anthology_match": "none",
+   "ir_anthology_candidates": []
+  },
+  "aql": {
+   "title": "The Archive Query Log: Mining Millions of Search Result Pages of Hundreds of Search Engines from 25 Years of Web Archives",
+   "year": 2023,
+   "ids": [
+    "10.1145/3539618.3591890"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+sigir+ReimerSFGS0HP23",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  },
+  "tirex": {
+   "title": "The Information Retrieval Experiment Platform",
+   "year": 2023,
+   "ids": [
+    "10.1145/3539618.3591888"
+   ],
+   "confidence": "confirmed",
+   "ir_anthology_url": "https://ir.webis.de/anthology/publications/rec+conf+sigir+FrobeRMDRB0HP23",
+   "ir_anthology_match": "title",
+   "ir_anthology_candidates": []
+  }
+ },
+ "tasks": {
+  "advertisement-in-retrieval-augmented-generation-2025": {
+   "status": "overview",
+   "papers": [
+    "touche25"
+   ]
+  },
+  "advertisement-in-retrieval-augmented-generation-2026": {
+   "status": "overview",
+   "papers": [
+    "touche26"
+   ]
+  },
+  "archive-query-log": {
+   "status": "related_only",
+   "related": [
+    "aql"
+   ]
+  },
+  "author-diarization": {
+   "status": "overview",
+   "papers": [
+    "pan16-lab",
+    "pan17-ai"
+   ]
+  },
+  "author-masking": {
+   "status": "overview",
+   "papers": [
+    "pan16-lab",
+    "pan17-ao",
+    "pan18-ao",
+    "pan17-lab",
+    "pan18-lab"
+   ]
+  },
+  "author-profiling": {
+   "status": "overview",
+   "papers": [
+    "pan13-ap",
+    "pan14-ap",
+    "pan15-lab",
+    "pan16-ap",
+    "pan17-ap",
+    "pan18-ap",
+    "pan19-ap",
+    "pan20-ap"
+   ],
+   "note": "PAN 2015 dedicated author-profiling overview (3rd) not found; pan15-lab used"
+  },
+  "authorship-attribution": {
+   "status": "overview",
+   "papers": [
+    "pan13-ai",
+    "pan15-ai",
+    "pan16-lab",
+    "pan17-lab",
+    "pan18-ai",
+    "pan19-aa",
+    "pan19-lab"
+   ],
+   "note": "PAN 2014 author-identification overview not found"
+  },
+  "authorship-verification": {
+   "status": "overview",
+   "papers": [
+    "pan13-ai",
+    "pan15-ai",
+    "pan20-av"
+   ],
+   "note": "PAN 2014 overview not found"
+  },
+  "causality-extraction-toucheclef26": {
+   "status": "overview",
+   "papers": [
+    "touche26"
+   ]
+  },
+  "celebrity-profiling": {
+   "status": "overview",
+   "papers": [
+    "pan19-cp",
+    "pan20-lab"
+   ]
+  },
+  "clickbait-detection": {
+   "status": "overview",
+   "papers": [
+    "clickbait17"
+   ]
+  },
+  "clickbait-spoiling": {
+   "status": "overview",
+   "papers": [
+    "semeval23-5"
+   ]
+  },
+  "discourse-relation-sense-classification": {
+   "status": "overview",
+   "papers": [
+    "conll16-sdp"
+   ]
+  },
+  "fallacy-detection": {
+   "status": "overview",
+   "papers": [
+    "touche26"
+   ]
+  },
+  "generalizable-argument-mining": {
+   "status": "overview",
+   "papers": [
+    "touche26"
+   ]
+  },
+  "generative-ai-authorship-verification-panclef-2024": {
+   "status": "overview",
+   "papers": [
+    "pan24-lab"
+   ]
+  },
+  "generative-ai-authorship-verification-panclef-2025": {
+   "status": "overview",
+   "papers": [
+    "pan25-lab"
+   ]
+  },
+  "generative-ai-authorship-verification-panclef-2026": {
+   "status": "overview",
+   "papers": [
+    "pan26-lab"
+   ]
+  },
+  "hyperpartisan-news-detection": {
+   "status": "overview",
+   "papers": [
+    "semeval19-4"
+   ]
+  },
+  "ideology-and-power-identification-in-parliamentary-debates-2024": {
+   "status": "overview",
+   "papers": [
+    "touche24"
+   ]
+  },
+  "ideology-and-power-identification-in-parliamentary-debates-2025": {
+   "status": "overview",
+   "papers": [
+    "touche25"
+   ]
+  },
+  "inlg27-agent-in-the-loop": {
+   "status": "pending",
+   "note": "task of this shared task itself; overview paper not written yet"
+  },
+  "ir-benchmarks": {
+   "status": "related_only",
+   "related": [
+    "tirex"
+   ]
+  },
+  "longeval-2025": {
+   "status": "overview",
+   "papers": [
+    "longeval25"
+   ],
+   "note": "dedicated 'Overview of the CLEF 2025 LongEval Lab' not found"
+  },
+  "longeval-2026": {
+   "status": "overview",
+   "papers": [
+    "longeval26"
+   ]
+  },
+  "lsr-benchmark": {
+   "status": "not_found"
+  },
+  "multi-author-writing-style-analysis-2024": {
+   "status": "overview",
+   "papers": [
+    "pan24-lab"
+   ]
+  },
+  "multi-author-writing-style-analysis-2025": {
+   "status": "overview",
+   "papers": [
+    "pan25-lab"
+   ]
+  },
+  "multi-author-writing-style-analysis-2026": {
+   "status": "overview",
+   "papers": [
+    "pan26-lab"
+   ]
+  },
+  "ntcir-tot": {
+   "status": "not_found",
+   "note": "NTCIR-18 ToT overview not found in OpenAlex/Crossref"
+  },
+  "oppositional-thinking-analysis-at-panclef-2024": {
+   "status": "overview",
+   "papers": [
+    "pan24-lab"
+   ]
+  },
+  "pan21-authorship-verification": {
+   "status": "overview",
+   "papers": [
+    "pan21-lab"
+   ]
+  },
+  "pan21-profiling-hate-speech-spreaders-on-twitter": {
+   "status": "overview",
+   "papers": [
+    "pan21-hsp",
+    "pan21-lab"
+   ]
+  },
+  "pan21-style-change-detection": {
+   "status": "overview",
+   "papers": [
+    "pan21-lab"
+   ]
+  },
+  "pan22-authorship-verification": {
+   "status": "overview",
+   "papers": [
+    "pan22-lab"
+   ]
+  },
+  "pan22-profiling-irony-and-stereotype-spreaders-on-twitter": {
+   "status": "overview",
+   "papers": [
+    "pan22-irostereo",
+    "pan22-lab"
+   ]
+  },
+  "pan22-style-change-detection": {
+   "status": "overview",
+   "papers": [
+    "pan22-scd",
+    "pan22-lab"
+   ]
+  },
+  "pan23-cross-discourse-type-authorship-verification": {
+   "status": "overview",
+   "papers": [
+    "pan23-lab"
+   ]
+  },
+  "pan23-multi-author-writing-style-analysis": {
+   "status": "overview",
+   "papers": [
+    "pan23-lab"
+   ]
+  },
+  "pan23-profiling-cryptocurrency-influencers-with-few-shot-learning": {
+   "status": "overview",
+   "papers": [
+    "pan23-lab"
+   ]
+  },
+  "pan23-trigger-detection": {
+   "status": "overview",
+   "papers": [
+    "pan23-lab"
+   ]
+  },
+  "pan23-text-detoxification": {
+   "status": "no_overview_course_or_test",
+   "note": "task name 'TBD TO delete'"
+  },
+  "pan24-text-detoxification": {
+   "status": "overview",
+   "papers": [
+    "pan24-detox",
+    "pan24-lab"
+   ]
+  },
+  "pan25-generated-plagiarism-detection": {
+   "status": "overview",
+   "papers": [
+    "pan25-plag",
+    "pan25-lab"
+   ]
+  },
+  "pan26-generated-plagiarism-detection": {
+   "status": "overview",
+   "papers": [
+    "pan26-plag",
+    "pan26-lab"
+   ]
+  },
+  "product-line-sampling": {
+   "status": "overview",
+   "papers": [
+    "splc19-sampling"
+   ]
+  },
+  "rag4reports": {
+   "status": "not_found"
+  },
+  "reneuir-2024": {
+   "status": "overview",
+   "papers": [
+    "reneuir24"
+   ]
+  },
+  "retrieval-augmented-debating-2025": {
+   "status": "overview",
+   "papers": [
+    "touche25"
+   ]
+  },
+  "retrieval-augmented-generation": {
+   "status": "not_found",
+   "note": "TREC AutoJudge overview not found"
+  },
+  "scai-eval-2024-data-submission": {
+   "status": "not_found"
+  },
+  "scai-eval-2024-metric-submission": {
+   "status": "not_found"
+  },
+  "scai-qrecc": {
+   "status": "overview",
+   "papers": [
+    "scai-qrecc"
+   ]
+  },
+  "shallow-discourse-parsing": {
+   "status": "overview",
+   "papers": [
+    "conll16-sdp"
+   ],
+   "note": "CoNLL 2015 overview not found"
+  },
+  "sisap-2026": {
+   "status": "overview",
+   "papers": [
+    "sisap26"
+   ]
+  },
+  "source-retrieval": {
+   "status": "overview",
+   "papers": [
+    "pan13-plag"
+   ],
+   "note": "PAN 2012/2014/2015 source-retrieval overviews not found"
+  },
+  "style-breach-detection": {
+   "status": "overview",
+   "papers": [
+    "pan17-ai",
+    "pan18-ai",
+    "pan19-scd",
+    "pan20-lab"
+   ]
+  },
+  "text-alignment": {
+   "status": "overview",
+   "papers": [
+    "pan13-plag"
+   ],
+   "note": "PAN 2012/2014/2015 text-alignment overviews not found"
+  },
+  "text-watermarking-panclef-2026": {
+   "status": "overview",
+   "papers": [
+    "pan26-lab"
+   ]
+  },
+  "tldr-generation": {
+   "status": "not_found",
+   "note": "INLG 2019 TL;DR challenge overview not found; Voelske et al. 2017 is the dataset paper"
+  },
+  "touche-2023-task-2": {
+   "status": "overview",
+   "papers": [
+    "touche23"
+   ]
+  },
+  "touche-2023-task-4": {
+   "status": "overview",
+   "papers": [
+    "touche23"
+   ]
+  },
+  "touche-task-1": {
+   "status": "overview",
+   "papers": [
+    "touche20",
+    "touche21",
+    "touche22",
+    "touche23"
+   ]
+  },
+  "touche-task-2": {
+   "status": "overview",
+   "papers": [
+    "touche20",
+    "touche21",
+    "touche22"
+   ]
+  },
+  "touche-task-3": {
+   "status": "overview",
+   "papers": [
+    "touche22",
+    "touche23"
+   ]
+  },
+  "trec-auto-judge": {
+   "status": "not_found"
+  },
+  "triple-scoring": {
+   "status": "overview",
+   "papers": [
+    "wsdm17"
+   ]
+  },
+  "uniagent-2026": {
+   "status": "overview",
+   "papers": [
+    "uniagent26"
+   ]
+  },
+  "universal-dependency-learning": {
+   "status": "not_found",
+   "note": "CoNLL 2018 UD overview not found"
+  },
+  "up2date": {
+   "status": "overview",
+   "papers": [
+    "up2date"
+   ]
+  },
+  "valueeval-2024-human-value-detection": {
+   "status": "overview",
+   "papers": [
+    "touche24"
+   ],
+   "related": [
+    "touche23-valueeval"
+   ]
+  },
+  "valueeval-at-semeval-2023-human-value-detection": {
+   "status": "overview",
+   "papers": [
+    "semeval23-4"
+   ]
+  },
+  "vandalism-detection": {
+   "status": "overview",
+   "papers": [
+    "wsdm17"
+   ]
+  },
+  "webpage-classification": {
+   "status": "not_found"
+  },
+  "workshop-on-open-web-search": {
+   "status": "overview",
+   "papers": [
+    "wows24"
+   ]
+  },
+  "wows-2026": {
+   "status": "overview",
+   "papers": [
+    "wows26"
+   ]
+  },
+  "wows-eval": {
+   "status": "overview",
+   "papers": [
+    "wows25"
+   ]
+  },
+  "chat-analytics-for-twitch": {
+   "status": "not_found"
+  }
+ },
+ "no_overview_course_or_test": [
+  "bo-grundlagen-der-regelungstechnik-ss2022",
+  "buw-nlp-course-summer-term-2022",
+  "dscscdcs",
+  "ir-convention-test",
+  "ir-lab-augsburg-jena-koln-leipzig-sose-2024",
+  "ir-lab-jena-leipzig-sose-2023",
+  "ir-lab-jena-leipzig-wise-2023",
+  "ir-lab-padua-2024",
+  "ir-lab-sose-2024",
+  "ir-lab-wise-2024",
+  "ir-lab-wise-2025",
+  "ir-lab-wise-2026",
+  "iranthology-memory",
+  "mlbuw-winter-term-2022",
+  "mlbuw-winter-term-2023",
+  "nlpbuw-fsu-sose-24",
+  "nlpbuw-summer-term-2023",
+  "nlpfsu-summer-term-2023",
+  "ti-tu-te",
+  "tira-tutorial",
+  "tira-tutorial-ir-task"
+ ]
+}
