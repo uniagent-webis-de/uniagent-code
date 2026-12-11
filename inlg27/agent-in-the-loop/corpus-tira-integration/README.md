@@ -35,8 +35,9 @@ Terms:
 3. **Find papers from the citation side**: collect papers citing TIRA (see seed list below). Papers that run on TIRA may cite it, but citing is not running, so classify each paper as `uses`, `cites`, or `mentions`. Also full-text search for "tira.io" and "TIRA".
    **The same applies to the overview papers**: once the overview paper(s) of every TIRA task are identified and included in the corpus, also collect all papers that cite them (OpenAlex `cites:<overview id>`), since those are likely participant/notebook or follow-up papers. Record in `cites_seeds` (or an analogous `cites_overview` field) which overview paper each one cites.
 4. **Match** papers to tasks, teams, software and runs (keys: task id, year, team name, CEUR volume). Keep ambiguous or missing matches explicit instead of guessing.
-5. **Check completeness** (see below).
-6. **Export** to the corpus format and make the result visible in the corpus viewer / ir-anthology.
+5. **Link every paper to dblp**: each paper must get a `dblp_url` (dblp record page, e.g. `https://dblp.org/rec/conf/clef/...`) and `dblp_key`. Lookup order: DOI via the dblp API (`https://dblp.org/search/publ/api?q=<doi>&format=json`), then title+year search, then the ir-anthology record (its `pub` URI is the dblp URI, see `link_ir_anthology.py`). Implemented by `link_ir_anthology.py` (anthology matches) followed by `link_dblp_dump.py` (offline match against the dblp XML dump, because the dblp web API blocks scripted clients). Keep ambiguous or missing matches explicit (`dblp_candidates`, empty `dblp_url`) and report papers without a dblp record; do not guess.
+6. **Check completeness** (see below).
+7. **Export** to the corpus format and make the result visible in the corpus viewer / ir-anthology.
 
 ## Seed citations (all versions of TIRA)
 
@@ -55,11 +56,12 @@ Store DOIs / OpenAlex ids for each seed, and key all papers by DOI or API id.
 
 JSON Lines (one object per line, no pretty-printing), one record per paper:
 
-`paper_id`, `doi`, `title`, `type` (overview / notebook / other), `relation_to_tira` (uses / cites / mentions), `tira_task`, `team`, `run_ids`, `code_url`, `pdf_url`, `ir_anthology_url` (deep link to https://ir.webis.de/, if available), `open_access`, `source`, `retrieved_at`.
+`paper_id`, `doi`, `title`, `type` (overview / notebook / other), `relation_to_tira` (uses / cites / mentions), `tira_task`, `team`, `run_ids`, `code_url`, `pdf_url`, `ir_anthology_url` (deep link to https://ir.webis.de/, if available), `dblp_url`, `dblp_key` (every paper should have one), `dblp_match` (`ir_anthology` / `dblp_dump_doi` / `dblp_dump_title` / `dblp_dump_prefix` / `preferred_clef` / `manual` / `ambiguous` / `none`), `dblp_candidates` (all candidate records if ambiguous; then `dblp_url` stays empty), `open_access`, `source`, `retrieved_at`.
 
 ## Completeness checks
 
 Report per task and year:
+- papers without a dblp link,
 - tasks without an overview paper,
 - papers without a task,
 - notebook papers without a matching team/run,

@@ -51,6 +51,11 @@ Find via ir-anthology, CEUR-WS, venue proceedings, the task `web` URL; user may 
 - [ ] Completeness report per task and year (README "Completeness checks").
 - [ ] Export to the corpus format / corpus viewer / ir-anthology; decide who owns the import.
 - [ ] Optional manual Google Scholar export as a supplement (no browser tool is available to the agent).
+- [~] dblp links (`dblp_key`, `dblp_url`, README pipeline step 5): done for 338/370 citing papers (192 ir-anthology, 82 dump DOI, 62 dump title, 2 dump prefix) and 58/63 overview papers (39 ir-anthology, 12 title, 1 prefix, 2 `preferred_clef`, 4 `manual`). Remaining:
+  - [ ] 32 citing papers and 1 overview paper (`uniagent26`, too new) have no dblp record by DOI/title/prefix. Mostly real gaps: the book "Literary Detective Work on the Computer" with 5 chapters, theses, non-IR journal articles, 2025/2026 papers not yet in dblp, 2014 CEUR notebooks under other titles. Decide whether book chapters/theses/off-topic articles stay in the corpus.
+  - [ ] 4 overview papers (Touché 2021-2023, 2025) stay `ambiguous` (several dblp records with the same title: CLEF LNCS vs CEUR); choose one or link all.
+  - [ ] `dblp_dump_title`, `dblp_dump_prefix` and `manual` links are not verified one by one; spot check a sample. Matches to `journals/corr` (arXiv) are used only if no other record has that title.
+  - [ ] Re-run `link_dblp_dump.py` (needs the dump, see `LOG.md`) after new papers are added; it is idempotent for already linked papers.
 - [~] ir-anthology deep links (`ir_anthology_url`): first pass done by `link_ir_anthology.py` (title match; 192/374 citing papers, 39/63 overview papers linked). Remaining:
   - [ ] 5 overview papers and 4 citing papers are `ambiguous` (several dblp records with the same title, e.g. Touché 2021-2025 in LNCS vs CEUR); candidates are in `ir_anthology_candidates`, pick one (prefer the CLEF LNCS record) or link all.
   - [ ] 19 overview papers and 178 citing papers have no title match: many are not in the anthology (SemEval/ACL, CoNLL, WSDM, SPLC, SCAI, brand-new 2026 papers, CEUR notebook papers). Check whether titles differ (e.g. `Overview of PAN'16`, subtitles) and whether the anthology is missing the entry; report entries to add to the anthology.

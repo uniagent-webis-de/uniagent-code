@@ -102,3 +102,30 @@ Chronological log of work in this directory (newest last). Every action that cha
 - Spot check: `pan25-lab` link resolves in the backend API to "Overview of PAN 2025: Voight-Kampff Generative AI Detection, ..." (`rec+conf+clef+BevendorffDFGGKMNPPSSSW25`).
 - Side effect: `task-overview-papers.json` is now rewritten with 1-space indentation (content unchanged).
 - Remaining work tracked in `OPEN_PROBLEMS.md`.
+
+## 2026-12-11 — dblp links added to the pipeline
+- Requirement: all papers must be connected to dblp. README: new pipeline step 5 (link every paper to dblp; lookup via DOI, title+year, or ir-anthology `pub` URI), new output fields `dblp_url`/`dblp_key`, new completeness check "papers without a dblp link". `OPEN_PROBLEMS.md`: new to-do. Not executed yet (documentation only).
+- README output format: added `dblp_match` and `dblp_candidates` (mirroring `ir_anthology_match`/`ir_anthology_candidates`). Documentation only.
+
+## 2026-12-11 — dblp links integrated (first pass)
+- `link_ir_anthology.py` now also writes `dblp_key`, `dblp_url`, `dblp_match` (`ir_anthology`/`ambiguous`/`none`), `dblp_candidates`; the anthology `pub` URI is the dblp URI, so the link is derived from the title match. Run in Docker: `docker run --rm -v "$PWD":/w -w /w python:3.12-slim python link_ir_anthology.py`.
+- Result: `papers-citing-tira.jsonl` 192 linked / 4 ambiguous / 178 none (of 374); `task-overview-papers.json` 39 linked / 5 ambiguous / 19 none (of 63). Example: `conf/clef/PotthastGPRSS14` -> https://dblp.org/rec/conf/clef/PotthastGPRSS14.
+- dblp API (dblp.org, dblp.uni-trier.de, dblp.dagstuhl.de) returns a bot challenge for curl, so no DOI/title lookup against dblp was done; the bot check was not circumvented. Next step: use the dblp XML dump for the remaining papers (see `OPEN_PROBLEMS.md`).
+
+## 2026-12-11 — dblp XML dump matching
+- Downloaded https://dblp.org/xml/dblp.xml.gz (1,129,970,075 bytes, md5 `b4850a3f1c04fe77db8dccd491d61b67`, equals `dblp.xml.gz.md5` on the server; retrieved 2026-12-11) and `dblp.dtd` to `/tmp/dblp` (not in the repo, too large).
+- New script `link_dblp_dump.py` (stdlib only; run in Docker): `docker run --rm -v "$PWD":/w -v /tmp/dblp:/dblp:ro -w /w python:3.12-slim python link_dblp_dump.py /dblp/dblp.xml.gz` (about 5 min). It streams the dump, keeps only records with a wanted title or DOI (`<ee>` doi.org URLs), and for papers with `dblp_match` `none`/`ambiguous` matches by DOI first, then normalized title with year check (|diff| <= 1). Several matching records: the unique non-`journals/corr` record is preferred, otherwise all stay in `dblp_candidates`. `proceedings` entries are skipped.
+- Result, citing papers (374): 192 ir_anthology, 43 dblp_dump_doi, 9 dblp_dump_title, 3 ambiguous, 127 none. Overview papers (63): 39 ir_anthology, 6 dblp_dump_title, 4 ambiguous, 14 none.
+- Examples: `touche24` -> `conf/ecir/KieselCHFALEHKLMMMRSSWPS24`, `semeval23-5` -> `conf/semeval/Frobe0GHP23`, `sisap26` -> `conf/sisap/AumullerFMT26`.
+- Caveats: title matches not manually verified; remaining open items in `OPEN_PROBLEMS.md`.
+
+## 2026-12-11 — Correction: dump scanner bug (most "no match" were false negatives)
+- The first dump run (entries above) reported 127 citing / 14 overview papers without a dblp link. A sample check showed that most were in the dump (e.g. `conf/semeval/IndurthiV23`). Cause: dblp writes `</inproceedings><inproceedings ...>` on one line, and `scan()` in `link_dblp_dump.py` missed the record starting on a closing line (roughly every second record). Fixed (the next record is now also read from the closing line, and closing lines of skipped record types are stripped) and the script was re-run (same command, about 5 min). Numbers in the previous entry are superseded.
+- Corrected result, citing papers (374): 192 ir_anthology, 82 dblp_dump_doi, 62 dblp_dump_title, 1 ambiguous, 37 none. Overview papers (63): 39 ir_anthology, 12 dblp_dump_title, 4 ambiguous, 8 none.
+- Remaining `none` are mostly real gaps (PAN 2014 CEUR notebooks, a book with chapters, 2026 papers, a thesis, junk OpenAlex records); see `OPEN_PROBLEMS.md`.
+
+## 2026-12-11 — Junk records excluded, prefix matching, manual dblp links
+- New `exclude_junk_papers.py` (run in Docker like the other scripts): moved 4 invalid OpenAlex records (title `UNIVERSITY OF OTAGO, NEW ZEALAND.` with year 1876, `Prelim pages`, `References`, one record without title) from `papers-citing-tira.jsonl` to `papers-citing-tira-excluded.jsonl` (with `excluded_reason`). `papers-citing-tira.jsonl` now has 370 records.
+- `link_dblp_dump.py`: added a prefix fallback (`dblp_dump_prefix`; one normalized title is a prefix of the other, shorter >= 30 chars, because dblp adds suffixes like "- Extended Abstract" / "Notebook for PAN at CLEF 2014"), `preferred_clef` (overview papers with one CLEF and one other record, e.g. ECIR extended abstract: PAN 2023, PAN 2024) and a `MANUAL` table (verified in the dump): `pan14-ap` -> `conf/clef/PardoRCPTSVD14`, `pan16-lab` -> `conf/clef/RossoPPSTS16`, `pan26-lab` -> `conf/clef/BevendorffFGJMNPPSTWZ26`, `wsdm17` -> `conf/wsdm/HeindorfPBBH17`. Re-run with the same command as before.
+- Result, citing papers (370): 192 ir_anthology, 82 dblp_dump_doi, 62 dblp_dump_title, 2 dblp_dump_prefix, 32 none. Overview papers (63): 39 ir_anthology, 12 dblp_dump_title, 1 dblp_dump_prefix, 2 preferred_clef, 4 manual, 4 ambiguous (Touché), 1 none (`uniagent26`).
+- The two prefix matches among citing papers are the PAN 2014 CEUR notebooks (`conf/clef/MayorHCMLFR14`, `conf/clef/SatyamADS14`).
